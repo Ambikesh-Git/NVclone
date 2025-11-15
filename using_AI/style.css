@@ -1,0 +1,147 @@
+/* -------------------------------------------
+   Base Colors & Variables
+------------------------------------------- */
+:root {
+  --bg: #f5f6f7;        /* smoky white */
+  --surface: #ffffff;
+  --text: #0f172a;      /* dark slate */
+  --muted: #6b7280;
+  --accent: #00b14f;    /* soft green */
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* -------------------------------------------
+   Global Styles
+------------------------------------------- */
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--text);
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 30px;
+}
+
+/* -------------------------------------------
+   Hero Section Layout
+------------------------------------------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-card {
+  background: var(--surface);
+  padding: 48px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* -------------------------------------------
+   Text Column
+------------------------------------------- */
+.kicker {
+  text-transform: uppercase;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+.lead {
+  color: var(--muted);
+  margin-bottom: 26px;
+  max-width: 60ch;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: rgba(0,177,79,0.12);
+  border: 1px solid rgba(0,177,79,0.25);
+  color: var(--text);
+}
+
+.btn-ghost {
+  border: 1px solid rgba(0,0,0,0.15);
+  color: var(--muted);
+}
+
+/* -------------------------------------------
+   Right Column — Visual Card
+------------------------------------------- */
+.visual {
+  display: flex;
+  justify-content: center;
+}
+
+.card-visual {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.gpu-plate {
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.visual-footer {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255,255,255,0.9);
+}
+
+.stat strong {
+  font-size: 16px;
+}
+
+.stat span {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* -------------------------------------------
+   Responsive
+------------------------------------------- */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-card {
+    padding: 30px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}
